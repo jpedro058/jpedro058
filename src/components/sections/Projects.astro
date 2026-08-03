@@ -6,7 +6,7 @@ import Section from "../Section.astro";
 import { projects } from "@cv";
 ---
 
-<Section className={Astro.props.className} title="Projects">
+<!-- <Section className={Astro.props.className} title="Projects">
 	<div class="grid grid-cols-1 gap-3 md:grid-cols-2 print:flex print:flex-col">
 		{
 			projects.map(({ url, description, highlights, name, isActive, github }) => {
@@ -49,40 +49,39 @@ import { projects } from "@cv";
 			})
 		}
 	</div>
-</Section>
-
+</Section> -->
 <style>
-	ul {
-		@apply ml-4 list-disc space-y-1;
-		li {
-			@apply text-skin-muted;
-		}
-	}
+  ul {
+    @apply ml-4 list-disc space-y-1;
+    li {
+      @apply text-skin-muted;
+    }
+  }
 
-	footer {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 4px;
-		font-size: 0.6rem;
-	}
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 0.6rem;
+  }
 
-	footer span {
-		border-radius: 6px;
-		background: #eee;
-		color: #444;
-		font-size: 0.6rem;
-		font-weight: 500;
-		padding: 0.2rem 0.6rem;
-	}
-	@keyframes flicker {
-		0% {
-			opacity: 1;
-		}
-		50% {
-			opacity: 0.25;
-		}
-		100% {
-			opacity: 1;
-		}
-	}
+  footer span {
+    border-radius: 6px;
+    background: #eee;
+    color: #444;
+    font-size: 0.6rem;
+    font-weight: 500;
+    padding: 0.2rem 0.6rem;
+  }
+  @keyframes flicker {
+    0% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.25;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
 </style>
