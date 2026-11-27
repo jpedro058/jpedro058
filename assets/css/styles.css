@@ -29,6 +29,8 @@
   --body-color: hsl(240, 100%, 2%);
   --container-color: hsl(240, 8%, 6%);
 
+  --cursor-rgb: 175, 153, 235;
+
   /*========== Font and typography ==========*/
   /*.5rem = 8px | 1rem = 16px ...*/
   --body-font: "Montserrat", sans-serif;
@@ -188,26 +190,45 @@ img {
 /*=============== CUSTOM CURSOR ===============*/
 .cursor {
   position: fixed;
-  left: 0;
   top: 0;
-  z-index: 9999;
-  width: 50px;
-  height: 50px;
-  background-color: var(--first-color-light);
+  left: 0;
+  width: 45px;
+  height: 45px;
   border-radius: 50%;
-  box-shadow: 0 0 30px var(--first-color);
-  mix-blend-mode: difference;
+  background-color: var(--first-color-light);
   pointer-events: none;
+  z-index: 10000;
+  mix-blend-mode: difference;
+
+  transform: translate(-50%, -50%);
   transition:
-    transform 0.2s ease-out,
-    left 0.2s ease-out,
-    top 0.2s ease-out,
-    width 0.3s,
-    height 0.3s;
+    width 0.3s ease,
+    height 0.3s ease,
+    opacity 0.3s ease;
+
+  box-shadow: 0 0 30px var(--first-color);
+}
+
+.cursor.hover {
+  width: 55px;
+  height: 55px;
+}
+
+.cursor.hidden {
+  opacity: 0;
+}
+
+#cursor-trail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
 }
 
 /* Hide the custom cursor */
-.hide-cursor {
+.cursor.hide-cursor {
   height: 0;
   width: 0;
 }
@@ -917,7 +938,8 @@ img {
 
 /* Custom cursor is hidden for mobile devices */
 @media (pointer: coarse) {
-  .cursor {
-    display: none;
+  .cursor,
+  #cursor-trail {
+    display: none !important;
   }
 }
