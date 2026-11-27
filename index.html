@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--=============== FAVICON ===============-->
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon"
+    />
+
+    <!--=============== REMIXICONS ===============-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+
+    <!--=============== SWIPER CSS ===============-->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>João Laranjeiro</title>
+  </head>
+  <body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <div class="blob-animate"></div>
+
+      <nav class="nav container">
+        <a href="#" class="nav__logo">João</a>
+
+        <div class="nav__menu">
+          <ul class="nav__list">
+            <li>
+              <a href="#about" class="nav__link">About Me</a>
+            </li>
+            <li>
+              <a href="#contact" class="nav__link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!-- CUSTOM CURSOR -->
+      <div class="cursor"></div>
+
+      <!--==================== HOME ====================-->
+      <section class="home section">
+        <div class="home__shadow"></div>
+
+        <div class="home__container container grid">
+          <div class="home__data">
+            <h3 class="home__greeting">Hello, I'm</h3>
+
+            <h1 class="home__name">
+              João <br />
+              Laranjeiro
+            </h1>
+          </div>
+
+          <div class="home__image">
+            <div class="blob-animate"></div>
+            <img
+              src="assets/img/profile-pic.png"
+              alt="img"
+              class="home__perfil"
+            />
+          </div>
+
+          <div class="home__info">
+            <h3 class="home__split">Software</h3>
+
+            <h2 class="home__profession-1">Engineer</h2>
+            <h2 class="home__profession-2">& Developer</h2>
+          </div>
+
+          <div class="home__social">
+            <a
+              href="https://github.com/jpedro058"
+              target="_blank"
+              class="home__social-link"
+            >
+              <i class="ri-github-line"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/joao-laranjeiro/"
+              target="_blank"
+              class="home__social-link"
+            >
+              <i class="ri-linkedin-box-line"></i>
+            </a>
+          </div>
+
+          <a
+            href="assets/pdf/João_Laranjeiro_CV.pdf"
+            download
+            target="_blank"
+            class="home__cv"
+            >RESUME <i class="ri-file-list-2-line"></i
+          ></a>
+        </div>
+      </section>
+      <!--==================== WORK ====================-->
+      <section class="work section" id="about">
+        <h2 class="section__title">
+          <span>My Work</span>
+          <br />
+          Experience
+        </h2>
+
+        <div class="work__container container grid">
+          <div class="work__tabs">
+            <button class="work__button work-active" data-target="#experience">
+              Experience <i class="ri-briefcase-3-line"></i>
+            </button>
+
+            <button class="work__button" data-target="#education">
+              Education <i class="ri-graduation-cap-line"></i>
+            </button>
+          </div>
+
+          <div class="work__area">
+            <div class="work__line"></div>
+
+            <div class="work__content work-active" data-content id="experience">
+              <div class="work__card">
+                <div class="work__data">
+                  <div>
+                    <h1 class="work__title">
+                      Full-Stack <br />
+                      Developer
+                    </h1>
+                    <h3 class="work__subtitle">Softinsa</h3>
+                  </div>
+
+                  <h2 class="work__year">2022</h2>
+                </div>
+
+                <p class="work__description">
+                  Developed and maintained frontend and backend application
+                  features, implemented integrations and REST APIs, and
+                  contributed to web application development using React,
+                  TypeScript, JavaScript and Node.js.
+                </p>
+              </div>
+
+              <div class="work__card">
+                <div class="work__data">
+                  <div>
+                    <h1 class="work__title">
+                      Frontend <br />
+                      Developer
+                    </h1>
+                    <h3 class="work__subtitle">TOMIWORLD</h3>
+                  </div>
+
+                  <h2 class="work__year">2024</h2>
+                </div>
+
+                <p class="work__description">
+                  Developed a statistical analysis and reporting module,
+                  integrating REST APIs and creating interactive data
+                  visualizations, charts and highlights using React, TypeScript,
+                  Material UI and Chart.js.
+                </p>
+              </div>
+
+              <div class="work__card">
+                <div class="work__data">
+                  <div>
+                    <h1 class="work__title">
+                      Full-Stack <br />
+                      Developer
+                    </h1>
+                    <h3 class="work__subtitle">BRNDTS</h3>
+                  </div>
+
+                  <h2 class="work__year">2026</h2>
+                </div>
+
+                <p class="work__description">
+                  Developed full-stack features for an advertising analytics
+                  platform, building interactive dashboards, REST APIs and
+                  real-time event processing systems using React, TypeScript,
+                  Node.js, Express and PostgreSQL.
+                </p>
+              </div>
+            </div>
+
+            <div class="work__content" data-content id="education">
+              <div class="work__card">
+                <div class="work__data">
+                  <div>
+                    <h1 class="work__title">
+                      Bachelor's <br />
+                      Degree
+                    </h1>
+                    <h3 class="work__subtitle">
+                      University Polytechnic of Viseu
+                    </h3>
+                  </div>
+
+                  <h2 class="work__year">2024</h2>
+                </div>
+
+                <p class="work__description">
+                  Bachelor's degree in Computer Engineering, developing a solid
+                  foundation in programming, software development, databases,
+                  algorithms and computer systems.
+                </p>
+              </div>
+
+              <div class="work__card">
+                <div class="work__data">
+                  <div>
+                    <h1 class="work__title">
+                      Master's <br />
+                      Degree
+                    </h1>
+                    <h3 class="work__subtitle">University of Coimbra</h3>
+                  </div>
+
+                  <h2 class="work__year">2026</h2>
+                </div>
+
+                <p class="work__description">
+                  Master's degree in Software Engineering, focusing on software
+                  architecture, web development, database systems, software
+                  design and engineering practices.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+        <div class="contact__container container grid">
+          <div class="contact__data">
+            <h2 class="section__title">Contact Me</h2>
+
+            <p class="contact__description">Tell me about your next project.</p>
+
+            <button class="contact__button button" id="contact-btn">
+              Copy email <i class="ri-file-copy-line"></i>
+              <span class="contact__email" id="contact-email"
+                >contact@jplaranjeiro.dev</span
+              >
+            </button>
+          </div>
+
+          <div class="contact__content grid">
+            <div class="contact__info grid">
+              <div>
+                <h3 class="contact__title">Email</h3>
+                <address class="contact__address">
+                  contact@jplaranjeiro.dev
+                </address>
+              </div>
+
+              <div>
+                <h3 class="contact__title">Location</h3>
+                <address class="contact__address">Coimbra, Portugal</address>
+              </div>
+            </div>
+
+            <div class="contact__social">
+              <h3 class="contact__title">Social Media</h3>
+
+              <div class="contact__links">
+                <a
+                  href="https://www.linkedin.com/in/joao-laranjeiro/"
+                  target="_blank"
+                  class="contact__link"
+                >
+                  LinkedIn
+                  <i class="ri-arrow-right-up-long-line"></i>
+                </a>
+                <a
+                  href="https://github.com/jpedro058"
+                  target="_blank"
+                  class="contact__link"
+                >
+                  Github
+                  <i class="ri-arrow-right-up-long-line"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer grid">
+      <div class="blob-animate"></div>
+
+      <div class="footer__copy">
+        All Rights Reserved By <span>João Laranjeio</span>
+      </div>
+
+      <div class="footer__year">&#169; <span id="footer-year"></span></div>
+    </footer>
+
+    <!--=============== SCROLLREVEAL ===============-->
+    <script src="assets/js/scrollreveal.min.js"></script>
+
+    <!--=============== ANIME JS ===============-->
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
